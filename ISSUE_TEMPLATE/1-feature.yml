@@ -1,0 +1,26 @@
+name: Feature
+description: A user-facing change or new capability (Jira "Story").
+type: Feature
+body:
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Outcome
+      description: Who gets what, and why it matters. One or two sentences.
+      placeholder: As a <role>, I can <do something> so that <benefit>.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: How we know it is done. These become the review checklist.
+      value: |
+        - [ ] 
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Design links, specs, constraints, open questions.
